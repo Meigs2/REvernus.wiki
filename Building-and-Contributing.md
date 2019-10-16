@@ -27,6 +27,7 @@ We're accepting contributions! If you wish to contribute please read the followi
 * Use implicit typing for local variables like so:
 * var pleaseUseCamelCaseForLocalVariables = new CapitalizeTheFirstCharacterInPropertiesMethodsAndClassNames();
     * Check around in the code to get a general idea of how to name variables, methods, etc.
+    * As said in the Coding Conventions, if the return type of the method you're calling is unclear, explicitly type the variable.
 * Variable and method names should be descriptive and informative. If you cannot tell exactly what a object is by looking at its name, you should consider refactoring. Looking at you, Rebel.
 * PR's should be well written and thoroughly describe what your changes do.
 
