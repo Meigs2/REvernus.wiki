@@ -1,4 +1,4 @@
-## Building REvernus:
+# Building REvernus:
 Because there is no public release of REvernus (at the time of writing) you will need to build REvernus yourself.
 
 In order to build REvernus you will need:
@@ -6,9 +6,9 @@ In order to build REvernus you will need:
     * Ensure you have the .Net Desktop Development Workload checked while installing. Under "Individual Components" verify that ".NET Core 3.0 Development Tools" is checked! 
     * If you already have Visual Studio installed but not the development environment or aren't sure if you have it installed correctly, open the Visual Studio installer and under "more" click modify and add the .Net Desktop Development Workload and ensure ".NET Core 3.0 Development Tools" is checked.
 
-And that's basically it. Open REvernus.sln, hit F5 (or press the play button that has "REvernus" next to it) and it should build and run! If you want to try the latest unreleased features, building off of the `develop` branch will be what you want to do. Beware, changes there can be breaking. If you have any issues let us know in the Discord and we'll try to help!
+And that's basically it. Download and extract the project to a folder, open REvernus.sln, hit F5 (or press the play button that has "REvernus" next to it) and it should build and run! If you want to try the latest unreleased features, building off of the `develop` branch will be what you want to do. Beware, changes there can be volatile and may break things. If you have any issues let us know in the Discord and we'll try to help!
 
-## Contributing
+# Contributing
 
 We're accepting contributions! If you wish to contribute please read the following:
 1. Fork the repo on your Github
@@ -21,4 +21,13 @@ We're accepting contributions! If you wish to contribute please read the followi
 1. If changes need to be made, they will be detailed in the Pull Request.
 1. Wait for the request to be accepted/rejected.
 
-That's about everything you need to know! If you have any questions, don't be afraid to ask in the Discord.
+## Contribution Guidelines
+* Please try to write neat, well formatted code. Sloppily written code may be asked to be refactored and/or rewritten.
+* Follow the [C# Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions) to the best of your ability. Contributions that do not conform may be asked to be changed.
+* Use implicit typing for local variables like so:
+* var pleaseUseCamelCaseForLocalVariables = new CapitalizeTheFirstCharacterInPropertiesMethodsAndClassNames();
+    * Check around in the code to get a general idea of how to name variables, methods, etc.
+* Variable and method names should be descriptive and informative. If you cannot tell exactly what a object is by looking at its name, you should consider refactoring. Looking at you, Rebel.
+* PR's should be well written and thoroughly describe what your changes do.
+
+These are general guidelines to help try and keep the codebase nice and clean. If you have any questions, as always, dont be afraid to ask in the Discord!
