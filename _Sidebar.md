@@ -1,7 +1,7 @@
 # Overview
 [About REvernus](Home)
 
-# Individual Features
+# Features
 [The Market Order Tab](Market-Order-Tab)
 
 # Building and Contributing
