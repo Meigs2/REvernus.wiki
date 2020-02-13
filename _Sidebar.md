@@ -1,8 +1,9 @@
 ## Overview
 [About REvernus](Home)
 
-## Features
+## Features and Information
 [The Market Order Tab](Market-Order-Tab)
+[The Margin Tool]()
 
-## Building and Contributing
+## The Code
 [Building and Contribution Guidelines](Building-and-Contributing)
