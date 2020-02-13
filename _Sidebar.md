@@ -1,7 +1,7 @@
 ## Overview
 [About REvernus](Home)
 
-## Features and Information
+## Features
 [The Market Order Tab](Market-Order-Tab)
 
 [The Margin Tool](The-Margin-Tool)
