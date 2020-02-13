@@ -27,6 +27,6 @@ We're accepting contributions! If you wish to contribute please read the followi
 ## Contribution Guidelines
 * Please try to write neat, well formatted code. Sloppily written code may be asked to be refactored and/or rewritten.
 * Follow the [C# Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions) when formatting your code. Contributions that do not conform will be asked to change.
-* PR's should be well written and thoroughly but concisely describe what your changes do. **Poorly written PR's will be required to be changed before being looked at.**
+* PR's should be well written and thoroughly but concisely describe what your changes do. **Poorly written PR's will be required to be revised before your code is even looked at.**
 
 These are general guidelines to help try and keep the codebase nice and clean. If you have any questions, as always, dont be afraid to ask in the Discord!
