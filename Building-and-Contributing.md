@@ -8,6 +8,9 @@ In order to build REvernus you will need:
 
 And that's basically it. Download and extract the project to a folder, open REvernus.sln, hit F5 (or press the play button that has "REvernus" next to it) and it should build and run! If you want to try the latest unreleased features, building off of the `develop` branch will be what you want to do. Beware, changes there can be volatile and may break things. If you have any issues let us know in the Discord and we'll try to help!
 
+## Common Issues
+1. If you have downloaded REvernus from source and try to open the project, and are getting errors about missing modules, "unsupported" things, etc, ensure you have the .Net Desktop Development Workload checked in your installation of Visual Studio! Visual Studio can't find code related to desktop development, and wont let you load or build the project.
+
 # Contributing
 
 We're accepting contributions! If you wish to contribute please read the following:
